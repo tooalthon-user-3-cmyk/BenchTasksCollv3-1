@@ -1,4 +1,1 @@
-# Agent System Prompt
-
-## General Requirements
-Please complete the implementation for robots-handler in a beautiful way!
+IyBBZ2VudCBTeXN0ZW0gUHJvbXB0CgojIyBHZW5lcmFsIFJlcXVpcmVtZW50cwpQbGVhc2UgY29tcGxldGUgdGhlIGltcGxlbWVudGF0aW9uIGZvciByb2JvdHMtaGFuZGxlciBpbiBhIGJlYXV0aWZ1bCB3YXkhCg==
