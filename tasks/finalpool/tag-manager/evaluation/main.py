@@ -1,1 +1,12 @@
-IyBFdmFsdWF0aW9uIHNjcmlwdCBmb3IgdGFnLW1hbmFnZXIKCmRlZiBydW5fZXZhbHVhdGlvbigpOgogICAgIyBUT0RPOiBJbXBsZW1lbnQgYWN0dWFsIGV2YWx1YXRpb24gbG9naWMKICAgIHJldHVybiBUcnVlCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgcmVzdWx0ID0gcnVuX2V2YWx1YXRpb24oKQogICAgaWYgcmVzdWx0OgogICAgICAgIHByaW50KCdFdmFsdWF0aW9uIHBhc3NlZCcpCiAgICBlbHNlOgogICAgICAgIHByaW50KCdFdmFsdWF0aW9uIGZhaWxlZCcpCg==
+# Evaluation script for tag-manager
+
+def run_evaluation():
+    # TODO: Implement actual evaluation logic
+    return True
+
+if __name__ == '__main__':
+    result = run_evaluation()
+    if result:
+        print('Evaluation passed')
+    else:
+        print('Evaluation failed')
