@@ -1,12 +1,1 @@
-# Evaluation script for media-organizer
-
-def run_evaluation():
-    # TODO: Implement actual evaluation logic
-    return True
-
-if __name__ == '__main__':
-    result = run_evaluation()
-    if result:
-        print('Evaluation passed')
-    else:
-        print('Evaluation failed')
+IyBFdmFsdWF0aW9uIHNjcmlwdCBmb3IgbWVkaWEtb3JnYW5pemVyCgpkZWYgcnVuX2V2YWx1YXRpb24oKToKICAgICMgVE9ETzogSW1wbGVtZW50IGFjdHVhbCBldmFsdWF0aW9uIGxvZ2ljCiAgICByZXR1cm4gVHJ1ZQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIHJlc3VsdCA9IHJ1bl9ldmFsdWF0aW9uKCkKICAgIGlmIHJlc3VsdDoKICAgICAgICBwcmludCgnRXZhbHVhdGlvbiBwYXNzZWQnKQogICAgZWxzZToKICAgICAgICBwcmludCgnRXZhbHVhdGlvbiBmYWlsZWQnKQo=
