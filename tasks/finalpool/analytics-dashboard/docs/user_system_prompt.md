@@ -1,1 +1,1 @@
-VGhpcyBpcyBhbiB1c2VyIHN5c3RlbSBwcm9tcHQgZm9yIGFuYWx5dGljcy1kYXNoYm9hcmQK
+This is an user system prompt for analytics-dashboard
